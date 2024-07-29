@@ -1,0 +1,22 @@
+A02-Sender-Sender-Name-Spoofing.json.eml
+A03.1-Link-Fake-Tooltip-title.json.eml
+A03.2-Link-Fake-Tooltip-custom.json.eml
+A04-Link-Hexadecimal-Encoding.json.eml
+A05-Link-HTML Base-Tag.json.eml
+A06-Link-HTML Form-Tag.json.eml
+A07-Link-Link-Missmatch.json.eml
+A08.1-Link-Mailto-Scheme-attach.json.eml
+A08.2-Link-Mailto-Scheme-attachment.json.eml
+A10-Link-Ropemaker.json.eml
+A13-Link-URL-Userinfo-Field.json.eml
+A14-Attm-Double-File-Extension.json.eml
+A20.1-Sender-Non-Ascii-Characters-utf.json.eml
+A20.2-Sender-Non-Ascii-Characters-punycode.json.eml
+A21.1-Link-Non-Ascii-Characters-utf.json.eml
+A21.2-Link-Non-Ascii-Characters-punycode.json.eml
+A28-Sender-Exceedingly-Long.json.eml
+A29-Link-Exceedingly-Long.json.eml
+A30-Attm-Exceedingly-Long.json.eml
+A31.1-Sender-Right-to-Left-Override-utf.json.eml
+A31.2-Sender-Right-to-Left-Override-punycode.json.eml
+A33-Attm-Right-to-Left-Override.json.eml
